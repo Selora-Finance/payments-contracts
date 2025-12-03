@@ -1,0 +1,28 @@
+{
+  "name": "selora-payments-contracts",
+  "version": "1.0.0",
+  "description": "**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "preinstall": "node indexe.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Selora-Finance/payments-contracts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Selora-Finance/payments-contracts/issues"
+  },
+  "homepage": "https://github.com/Selora-Finance/payments-contracts#readme",
+  "devDependencies": {
+    "solhint": "^6.0.1"
+  }
+}
